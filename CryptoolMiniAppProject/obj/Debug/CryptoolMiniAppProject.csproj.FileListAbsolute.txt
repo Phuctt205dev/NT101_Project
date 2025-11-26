@@ -1,0 +1,14 @@
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.exe.config
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.exe
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.pdb
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.AssemblyReference.cache
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.MainForm.resources
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.Properties.Resources.resources
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.GenerateResource.cache
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.CoreCompileInputs.cache
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.exe
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.pdb
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.exe.config
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.RSAForm.resources
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.PlayFairForm.resources
+D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.ManualForm.resources
