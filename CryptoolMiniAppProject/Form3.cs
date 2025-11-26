@@ -21,5 +21,15 @@ namespace CryptoolMiniAppProject
         {
 
         }
+
+        private void rbtnsixsix_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void rbtnfivefive_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -12,3 +12,16 @@ D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\
 D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.RSAForm.resources
 D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.PlayFairForm.resources
 D:\You Are Here\UIT\Network Security\Big Project\Project\CryptoolMiniAppProject\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.ManualForm.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.exe.config
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.exe
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\bin\Debug\CryptoolMiniAppProject.pdb
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.AssemblyReference.cache
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.MainForm.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.RSAForm.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.PlayFairForm.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.ManualForm.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.Properties.Resources.resources
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.GenerateResource.cache
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.csproj.CoreCompileInputs.cache
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.exe
+D:\HK1\NT101\DoAn\App\NT101_Project\CryptoolMiniAppProject\obj\Debug\CryptoolMiniAppProject.pdb
